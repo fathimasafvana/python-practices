@@ -5,8 +5,11 @@
 
 # Inp : s1 = "Hey", s2 = "Hi"
 # Out: False
-a = input("Enter a first string:").lower()
-b = input("Enter a second string:").lower()
+
+# Check if two strings are anagrams
+
+a = input("Enter first string: ").lower()
+b = input("Enter second string: ").lower()
 
 first = {}
 second = {}
@@ -17,11 +20,11 @@ for i in a:
     else:
         first[i] = 1
 
-for i in b:
-    if i in second:
-        second[i] += 1
+for j in b:
+    if j in second:
+        second[j] += 1
     else:
-        second[i] = 1
+        second[j] = 1
 
 if first == second:
     print(True)
